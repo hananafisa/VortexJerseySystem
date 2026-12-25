@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Tetapan asas dokumen: encoding UTF-8 & paparan responsif ikut saiz skrin -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us & Contact | Vortex Jersey System</title>
+  <meta name="description" content="Meet Vortex Jersey System and find our contact details, operating hours and location in Pasir Mas, Kelantan.">
+  <meta name="theme-color" content="#202a44">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <!-- Muat turun font dari Google Fonts: Barlow Condensed, Jost, Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Jost:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&amp;display=swap" rel="stylesheet">
+
+  <!-- CSS global (common.css) & CSS khusus untuk halaman contact/about us (contact.css) -->
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/contact.css">
+
+  <!-- Tambah class "js" pada <html> supaya CSS tahu JavaScript aktif -->
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<!-- data-page="contact" digunakan oleh JavaScript (pages.js) untuk kenalpasti halaman semasa -->
+<body data-page="contact">
+<!-- Pautan pintas (accessibility) untuk pengguna papan kekunci terus ke kandungan utama -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ===== Header: logo (left) + main navigation (right) ===== -->
+<header class="site-header">
+  <div class="container header__inner">
+    <!-- Logo & nama jenama yang paut balik ke index.html -->
+    <a class="brand" href="index.html" aria-label="Vortex Jersey System — home">
+      <span class="brand__mark" aria-hidden="true">V</span>
+      <span class="brand__text"><strong>Vortex</strong><small>Jersey System</small></span>
+    </a>
+
+    <!-- Butang troli versi telefon (data-open-cart trigger drawer troli, data-cart-count papar jumlah item) -->
+    <button class="cart-btn cart-btn--mobile" type="button" data-open-cart aria-label="Open shopping cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="cart-btn__count" data-cart-count data-zero="true">0</span></button>
+
+    <!-- Butang hamburger menu untuk paparan telefon/tablet -->
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+
+    <!-- Navigasi utama; aria-current="page" tandakan halaman aktif -->
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="catalog.html">Product</a></li>
+        <li><a href="contact.html" aria-current="page">About Us</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+      </ul>
+      <div class="nav__actions">
+        <!-- Butang troli versi desktop -->
+        <button class="cart-btn cart-btn--desktop" type="button" data-open-cart aria-label="Open shopping cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="cart-btn__count" data-cart-count data-zero="true">0</span></button>
+
+        <!-- Dipaparkan bila pengguna BELUM login (guest) -->
+        <div class="nav__auth" data-auth-guest>
+          <a class="btn btn-outline btn-sm" href="login.html">Login</a>
+          <a class="btn btn-primary btn-sm" href="signup.html">Sign up</a>
+        </div>
+
+        <!-- Dipaparkan bila pengguna SUDAH login (hidden secara lalai, dikawal oleh JS) -->
+        <div class="nav__auth" data-auth-user hidden>
+          <button class="btn btn-outline btn-sm" type="button" data-open-account>Hi, <span data-user-name></span></button>
+          <button class="btn btn-primary btn-sm" type="button" data-logout>Logout</button>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- Kandungan utama halaman -->
+<main id="main">
+
+<!-- About Us -->
+<!-- Bahagian latar belakang jenama, sejarah ringkas & banner -->
+<section class="about" aria-labelledby="about-title">
+  <div class="container">
+    <h1 id="about-title">About Us</h1>
+    <!-- About banner: replace the image with your own brand / team photo -->
+    <div class="about__banner">
+      <img src="images/aboutus/banneraboutus.jpeg" alt="Vortex Jersey System running jerseys, front and back">
+    </div>
+    <p class="about__lead">Building ideas into brands.</p>
+    <p class="about__text">Vortex is a Malaysian brand built around sports, lifestyle and modern self-expression. We create products designed to become part of your everyday lifestyle.</p>
+    <p class="about__text">Formerly known as Yeenkee Sport System, we make jerseys for teams, clubs, athletes and anyone who loves wearing them &mdash; with fixed prices, a clear size guide and a store that is open around the clock.</p>
+  </div>
+</section>
+
+<!-- Contact Us -->
+<!-- Bahagian maklumat perhubungan & peta lokasi operasi -->
+<section class="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <h2 id="contact-title">Contact Us</h2>
+    <div class="contact__grid">
+      <!-- Butiran alamat, emel (mailto:), telefon (tel:) & waktu operasi -->
+      <div class="contact__details">
+        <h3>Vortex Global</h3>
+        <ul class="contact__list">
+          <li><span class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><span><small>Address</small>Pasir Mas, Kelantan</span></li>
+          <li><span class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg></span><span><small>Email</small><a href="mailto:yeenkeesport@gmail.com?subject=Enquiry%20from%20Vortex%20Jersey%20System">yeenkeesport@gmail.com</a></span></li>
+          <li><span class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span><span><small>Phone</small><a href="tel:+601169558770">011-6955 8770</a></span></li>
+          <li><span class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><span><small>Operating hours</small>Monday &ndash; Friday, 9 AM &ndash; 6 PM</span></li>
+        </ul>
+      </div>
+      <!-- Peta Google Maps terbenam (loading="lazy" untuk jimat prestasi awal halaman) & pautan buka di luar -->
+      <div class="map">
+        <iframe title="Google Maps location preview: Pasir Mas, Kelantan" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pasir+Mas,+Kelantan,+Malaysia&amp;output=embed"></iframe>
+        <div class="map__foot"><span>Pasir Mas, Kelantan</span><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Pasir+Mas+Kelantan+Malaysia" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== Newsletter bar ===== -->
+<section class="newsletter" aria-labelledby="nl-title">
+  <div class="container newsletter__inner">
+    <div>
+      <h2 id="nl-title">Stay Updated</h2>
+      <p>New arrivals, store news, and a little inspiration. Straight to your box.</p>
+    </div>
+    <!-- Borang langganan emel; data-newsletter diurus oleh JS -->
+    <form class="newsletter__form" data-newsletter novalidate>
+      <div class="newsletter__field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg>
+        <label class="sr-only" for="nl-email">Email address</label>
+        <input class="input" id="nl-email" type="email" name="email" placeholder="Enter your email" autocomplete="email">
+      </div>
+      <button class="btn btn-primary" type="submit">Subscribe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="form-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <!-- Maklumat jenama, pendaftaran syarikat & alamat -->
+    <div class="footer__brand">
+      <a class="brand" href="index.html" aria-label="Vortex Jersey System — home">
+        <span class="brand__mark" aria-hidden="true">V</span>
+        <span class="brand__text"><strong>Vortex</strong><small>Jersey System</small></span>
+      </a>
+      <div class="footer__legal">
+      <p>&copy; 2026 YEENKEE GLOBAL (202303101549 (NS0282797-P)). All rights reserved.</p>
+      <p>Lot 1441, Lorong Madrasah Hj Daud, Kampung Perangkap, Bunut Susu, 17020 Pasir Mas, Kelantan, Malaysia</p>
+      <p>E-mel: <a href="mailto:yeenkeesport@gmail.com">yeenkeesport@gmail.com</a> &middot; Tel/WhatsApp: <a href="tel:+601169558770">011-6955 8770</a></p>
+      </div>
+    </div>
+
+    <!-- Pautan navigasi pantas (Explore) -->
+    <div class="footer__col">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="catalog.html">Catalog</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html">About us</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+      </ul>
+    </div>
+
+    <!-- Pautan media sosial (target="_blank" + rel="noopener noreferrer" untuk keselamatan) -->
+    <div class="footer__col">
+      <h3>Follow Us</h3>
+      <div class="social">
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="Vortex Jersey on TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 4c.4 2.6 2 4.2 5 4.4"/></svg></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Vortex Jersey on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="currentColor"/></svg></a>
+        <a href="https://shopee.com.my/" target="_blank" rel="noopener noreferrer" aria-label="Vortex Jersey on Shopee"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/><path d="M13.6 13.2c-.4-.7-1.3-.9-2-.5-.9.5-.8 1.6.2 2 1 .4 1.9.7 1.5 1.6-.4.8-1.6.8-2.3.1"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>&copy; 2026 Vortex Jersey System. All rights reserved.</span>
+  </div>
+</footer>
+
+<!-- ===== Slide-over shopping cart (drawer) ===== -->
+<!-- Lapisan gelap di belakang drawer -->
+<div class="overlay" id="drawer-overlay"></div>
+<!-- Panel troli dari tepi skrin (dikawal melalui aria-hidden & JS) -->
+<aside class="drawer" id="cart-drawer" aria-hidden="true" aria-labelledby="cart-title" role="dialog" aria-modal="true">
+  <div class="drawer__head">
+    <h2 id="cart-title">Shopping Cart</h2>
+    <button class="icon-btn" type="button" data-close-cart aria-label="Close cart">&times;</button>
+  </div>
+  <!-- Senarai item dalam troli dijana secara dinamik oleh JS -->
+  <div class="drawer__body" id="cart-items"></div>
+  <!-- Bahagian jumlah harga & butang checkout (hidden jika troli kosong) -->
+  <div class="drawer__foot" id="cart-foot" hidden>
+    <div class="drawer__total"><span>Total:</span><strong id="cart-total">RM0.00</strong></div>
+    <button class="btn btn-primary btn-block" type="button" data-checkout>Checkout</button>
+    <button class="btn btn-ghost" type="button" data-cart-clear>Clear Cart</button>
+  </div>
+</aside>
+
+<!-- ===== Product detail modal ===== -->
+<!-- Popup terperinci produk; kandungannya diisi secara dinamik ke dalam #product-body -->
+<div class="modal" id="modal-product" hidden role="dialog" aria-modal="true" aria-labelledby="product-title">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__dialog modal__dialog--product">
+    <button class="icon-btn modal__close" type="button" data-close-modal aria-label="Close">&times;</button>
+    <div id="product-body"></div>
+  </div>
+</div>
+
+<!-- ===== Checkout modal ===== -->
+<!-- Popup proses pembayaran & penghantaran -->
+<div class="modal" id="modal-checkout" hidden role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__dialog modal__dialog--wide">
+    <button class="icon-btn modal__close" type="button" data-close-modal aria-label="Close">&times;</button>
+    <!-- Paparan borang checkout -->
+    <div data-checkout-form-view>
+      <h2 id="checkout-title">Checkout</h2>
+      <p class="modal__lead">Tell us where to send your jerseys.</p>
+      <div class="checkout-grid">
+        <form id="checkout-form" novalidate>
+          <!-- Butiran penghantaran -->
+          <div class="field"><label for="co-name">Full name</label><input class="input" id="co-name" name="fullName" autocomplete="name"><p class="field__error"></p></div>
+          <div class="field"><label for="co-phone">Phone number</label><input class="input" id="co-phone" name="phone" type="tel" autocomplete="tel" placeholder="e.g. 011-1234 5678"><p class="field__error"></p></div>
+          <div class="field"><label for="co-address">Delivery address</label><textarea class="textarea" id="co-address" name="address" rows="2" autocomplete="street-address"></textarea><p class="field__error"></p></div>
+          <div class="field-row">
+            <div class="field"><label for="co-city">City</label><input class="input" id="co-city" name="city" autocomplete="address-level2"><p class="field__error"></p></div>
+            <div class="field"><label for="co-postcode">Postcode</label><input class="input" id="co-postcode" name="postcode" inputmode="numeric" maxlength="5" autocomplete="postal-code"><p class="field__error"></p></div>
+          </div>
+          <!-- Pilihan negeri -->
+          <div class="field"><label for="co-state">State</label>
+            <select class="select" id="co-state" name="state" autocomplete="address-level1">
+              <option value="">Select a state</option>
+              <option>Johor</option><option>Kedah</option><option>Kelantan</option><option>Melaka</option><option>Negeri Sembilan</option><option>Pahang</option><option>Perak</option><option>Perlis</option><option>Pulau Pinang</option><option>Sabah</option><option>Sarawak</option><option>Selangor</option><option>Terengganu</option><option>Kuala Lumpur</option><option>Putrajaya</option><option>Labuan</option>
+            </select><p class="field__error"></p></div>
+          <!-- Pilihan kaedah bayaran -->
+          <div class="field" role="radiogroup" aria-labelledby="pay-label">
+            <span class="label" id="pay-label">Payment method</span>
+            <div class="radio-cards">
+              <label class="radio-card"><input type="radio" name="payment" value="Online banking (FPX)"> Online banking (FPX)</label>
+              <label class="radio-card"><input type="radio" name="payment" value="Credit / debit card"> Credit / debit card</label>
+              <label class="radio-card"><input type="radio" name="payment" value="Bank transfer"> Bank transfer</label>
+            </div>
+            <p class="field__error"></p>
+          </div>
+          <!-- Nota tambahan pesanan (pilihan) -->
+          <div class="field"><label for="co-note">Order notes <span class="optional">(optional)</span></label><textarea class="textarea" id="co-note" name="note" rows="2" placeholder="Team name, custom numbers, special requests..."></textarea></div>
+          <button class="btn btn-primary btn-block" type="submit">Place order</button>
+          <p class="order-note">This is a prototype: no real payment is taken.</p>
+        </form>
+        <!-- Ringkasan pesanan di sebelah kanan -->
+        <aside class="order-summary" aria-label="Order summary">
+          <h3>Order summary</h3>
+          <div id="checkout-summary"></div>
+          <div class="order-total"><span>Total</span><strong id="checkout-total">RM0.00</strong></div>
+          <p class="order-note">Fixed pricing on every design. Delivery details are confirmed by our team after you order.</p>
+        </aside>
+      </div>
+    </div>
+    <!-- Paparan pengesahan selepas pesanan berjaya dihantar -->
+    <div data-checkout-done-view hidden></div>
+  </div>
+</div>
+
+<!-- ===== My account modal ===== -->
+<!-- Popup pengurusan profil pengguna & sejarah pesanan -->
+<div class="modal" id="modal-account" hidden role="dialog" aria-modal="true" aria-labelledby="account-title">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__dialog">
+    <button class="icon-btn modal__close" type="button" data-close-modal aria-label="Close">&times;</button>
+    <h2 id="account-title">My account</h2>
+    <p class="modal__lead">Manage your personal information and view your orders.</p>
+    <form id="account-form" novalidate>
+      <div class="field-row">
+        <div class="field"><label for="ac-first">First name</label><input class="input" id="ac-first" name="firstName"><p class="field__error"></p></div>
+        <div class="field"><label for="ac-last">Last name</label><input class="input" id="ac-last" name="lastName"><p class="field__error"></p></div>
+      </div>
+      <!-- Email diset readonly supaya pengguna tak boleh ubah emel akaun -->
+      <div class="field"><label for="ac-email">Email address</label><input class="input" id="ac-email" name="email" readonly></div>
+      <div class="field"><label for="ac-phone">Phone number <span class="optional">(optional)</span></label><input class="input" id="ac-phone" name="phone" type="tel"><p class="field__error"></p></div>
+      <button class="btn btn-primary" type="submit">Save changes</button>
+      <p class="form-msg" id="account-msg" role="status"></p>
+    </form>
+    <!-- Senarai pesanan terdahulu (diisi oleh JS) -->
+    <h3 class="modal__sub">My orders</h3>
+    <div class="orders-list" id="orders-list"></div>
+  </div>
+</div>
+
+<!-- Skrip JavaScript disusun ikut urutan kebergantungan (data produk -> state/localStorage -> UI komponen -> logik halaman) -->
+<script src="js/products.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

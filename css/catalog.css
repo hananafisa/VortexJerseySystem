@@ -1,0 +1,85 @@
+/* VORTEX JERSEY SYSTEM — catalog.html */
+
+.section--tight { padding: clamp(32px, 5vw, 56px) 0; }
+
+/* 08. CATALOG PAGE ------------------------------------------------------- */
+
+.catalog-hero { text-align: center; padding: clamp(48px, 7vw, 88px) 0 24px; }
+
+.catalog-hero h1 {
+  font-family: var(--font-sport); /* Chooses the text font. */
+  font-weight: 600; /* Makes the text normal or bold. */
+  font-size: clamp(48px, 8vw, 104px); /* Sets the text size. */
+  line-height: 0.95; /* Sets the space between text lines. */
+  letter-spacing: 0.02em; /* Sets the space between letters. */
+  text-transform: uppercase; /* Changes the letter case. */
+}
+
+.catalog-hero h1 span { display: block; }
+
+.catalog-hero h1 span:last-child { color: var(--navy); }
+
+.highlights {
+  display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; /* Controls how the element is shown. */
+  margin-top: 36px;
+}
+
+.highlight {
+  padding: 10px 26px; /* Adds space inside the element. */
+  background: transparent; /* Sets the background. */
+  border: 1.5px solid var(--line); /* Adds a line around the element. */
+  border-radius: 999px; /* Rounds the corners. */
+  font-family: var(--font-sport); font-weight: 600; font-size: 16px; /* Chooses the text font. */
+  letter-spacing: 0.24em; text-transform: uppercase; /* Sets the space between letters. */
+  color: var(--navy-text); /* Sets the text colour. */
+  transition: all 0.3s var(--ease); /* Makes style changes smoother. */
+}
+
+.highlight:hover { border-color: var(--navy); color: var(--navy); transform: translateY(-2px); }
+
+.highlight[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+
+.size-guide__grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 40px; align-items: start; }
+
+.table-wrap { overflow-x: auto; border-radius: var(--radius); background: var(--white); box-shadow: var(--shadow-sm); }
+
+.data-table { width: 100%; border-collapse: collapse; min-width: 440px; }
+
+.data-table caption { text-align: left; padding: 18px 22px 6px; font-size: 14px; color: var(--grey-text); caption-side: bottom; }
+
+.data-table th, .data-table td { padding: 15px 22px; text-align: center; }
+
+.data-table thead th {
+  background: var(--navy); color: var(--white-surface); /* Sets the background. */
+  font-family: var(--font-sport); font-weight: 600; font-size: 16px; /* Chooses the text font. */
+  letter-spacing: 0.16em; text-transform: uppercase; /* Sets the space between letters. */
+}
+
+.data-table tbody th { font-family: var(--font-sport); font-size: 19px; letter-spacing: 0.1em; color: var(--navy); }
+
+.data-table tbody tr { border-bottom: 1px solid var(--line); transition: background 0.25s; }
+
+.data-table tbody tr:last-child { border-bottom: 0; }
+
+.data-table tbody tr:hover { background: var(--grey-light); }
+
+/* 16. RESPONSIVE --------------------------------------------------------- */
+
+@media (max-width: 1020px) {
+  .size-guide__grid { grid-template-columns: 1fr; gap: 28px; }
+}
+
+@media (max-width: 600px) {
+  .highlight { letter-spacing: 0.14em; padding: 9px 18px; }
+}
+
+.highlight[aria-pressed="true"] {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #FFFFFF;
+}
+
+.data-table thead th {
+  background: var(--navy);
+  color: #FFFFFF;
+}

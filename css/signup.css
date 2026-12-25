@@ -1,0 +1,79 @@
+/* VORTEX JERSEY SYSTEM — signup.html */
+
+.password-wrap { position: relative; }
+
+.password-wrap .input { padding-right: 52px; }
+
+.check {
+  display: flex; /* Controls how the element is shown. */
+  align-items: flex-start; /* Aligns items across the row. */
+  gap: 10px; /* Sets the space between items. */
+  font-size: 14.5px; /* Sets the text size. */
+  cursor: pointer; /* Changes the mouse pointer. */
+}
+
+.check input {
+  appearance: none; /* Changes the default browser look. */
+  flex: none; /* Controls the size of a flex item. */
+  width: 20px; height: 20px; /* Sets the element width. */
+  margin: 1px 0 0; /* Removes or adds space outside the element. */
+  border: 1.5px solid var(--grey-text); /* Adds a line around the element. */
+  border-radius: 6px; /* Rounds the corners. */
+  background: #fff; /* Sets the background. */
+  display: grid; place-items: center; /* Controls how the element is shown. */
+  transition: all 0.2s var(--ease); /* Makes style changes smoother. */
+  cursor: pointer; /* Changes the mouse pointer. */
+}
+
+.check input::after {
+  content: ""; /* Adds content before or after an element. */
+  width: 10px; height: 6px; /* Sets the element width. */
+  border-left: 2.5px solid #fff; /* Adds a line on the left. */
+  border-bottom: 2.5px solid #fff; /* Adds a line at the bottom. */
+  transform: rotate(-45deg) scale(0); /* Moves, rotates or resizes the element. */
+  margin-top: -2px;
+  transition: transform 0.2s var(--ease); /* Makes style changes smoother. */
+}
+
+.check input:checked { background: var(--navy); border-color: var(--navy); }
+
+.check input:checked::after { transform: rotate(-45deg) scale(1); }
+
+.check a { color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--grey-border); transition: text-decoration-color 0.2s; }
+
+.check a:hover { text-decoration-color: var(--navy); }
+
+.terms-text { max-height: 46vh; overflow-y: auto; font-size: 15px; color: #5B6475; display: grid; gap: 12px; padding-right: 6px; }
+
+.terms-text h3 { font-family: var(--font-body); font-size: 15px; font-weight: 600; color: var(--navy-text); letter-spacing: 0; }
+
+.auth__card {
+  width: min(460px, 100%); /* Sets the element width. */
+  margin-inline: auto;
+  padding: clamp(28px, 5vw, 48px); /* Adds space inside the element. */
+  background: var(--white); /* Sets the background. */
+  border: 1px solid var(--line); /* Adds a line around the element. */
+  border-radius: var(--radius-lg); /* Rounds the corners. */
+  box-shadow: var(--shadow-sm); /* Adds a shadow. */
+}
+
+.auth__card h1 { font-size: 38px; text-align: center; margin-bottom: 8px; }
+
+.auth__sub { text-align: center; color: var(--grey-text); margin-bottom: 28px; font-size: 16px; }
+
+.auth__switch { text-align: center; margin-top: 22px; font-size: 15.5px; color: var(--grey-text); }
+
+.auth__switch a { color: var(--navy-text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--grey-border); }
+
+.auth__switch a:hover { color: var(--navy); text-decoration-color: var(--navy); }
+
+.auth .field-check { margin-bottom: 6px; }
+
+.auth .field-check + .field__error { margin-bottom: 14px; }
+
+.terms-text {
+  color: #5B6475;
+}
+
+/* Dipindahkan daripada style="" dalam HTML */
+#modal-terms .btn-block { margin-top: 22px; }

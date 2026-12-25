@@ -1,0 +1,64 @@
+/* VORTEX JERSEY SYSTEM — reviews.html */
+
+/* 14. REVIEWS ------------------------------------------------------------ */
+
+.reviews-head { text-align: center; padding: clamp(40px, 6vw, 72px) 0 36px; }
+
+.reviews-head h1 { font-family: var(--font-sport); font-weight: 700; font-size: clamp(36px, 5vw, 56px); letter-spacing: 0.06em; text-transform: uppercase; }
+
+.rating-summary { display: inline-flex; align-items: center; gap: 12px; margin-top: 10px; color: var(--grey-text); font-size: 15.5px; }
+
+.rating-summary strong { font-family: var(--font-sport); font-size: 30px; color: #F5B301; letter-spacing: 0.04em; }
+
+.stars { color: #F5B301; letter-spacing: 0.1em; font-size: 18px; white-space: nowrap; }
+
+.stars .off { color: #D9DFEA; }
+
+.review-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 900px; margin: 0 auto; }
+
+.review-card {
+  background: var(--white); /* Sets the background. */
+  border: 1px solid var(--line); /* Adds a line around the element. */
+  border-radius: var(--radius); /* Rounds the corners. */
+  padding: 22px 24px; /* Adds space inside the element. */
+  display: flex; flex-direction: column; gap: 10px; /* Controls how the element is shown. */
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease); /* Makes style changes smoother. */
+}
+
+.review-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+
+.review-card.is-new { animation: pop 0.7s var(--ease); border-color: var(--navy); }
+
+.review-card__top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+
+.review-card .tag { font-size: 12px; }
+
+.review-card p { font-size: 16px; color: #4A5365; }
+
+.review-card footer { margin-top: auto; font-size: 14px; color: var(--grey-text); display: flex; justify-content: space-between; gap: 10px; }
+
+.review-card footer b { color: var(--navy-text); font-weight: 600; }
+
+.review-form-wrap { max-width: 460px; margin: 64px auto 0; }
+
+.review-form-wrap h2 { font-family: var(--font-sport); text-align: center; font-weight: 700; font-size: 34px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 22px; }
+
+.review-form { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: clamp(24px, 4vw, 36px); box-shadow: var(--shadow-sm); }
+
+.star-input { border: 0; padding: 0; margin: 0; display: flex; flex-direction: row-reverse; justify-content: flex-end; gap: 4px; }
+
+.star-input input { position: absolute; opacity: 0; pointer-events: none; }
+
+.star-input label { font-size: 34px; line-height: 1; color: #D9DFEA; cursor: pointer; transition: color 0.2s, transform 0.25s var(--ease); }
+
+.star-input label:hover { transform: scale(1.2); }
+
+.star-input input:checked ~ label,
+.star-input label:hover,
+.star-input label:hover ~ label { color: #F5B301; }
+
+.star-input input:focus-visible + label { outline: 3px solid var(--navy-soft); border-radius: 6px; }
+
+@media (max-width: 600px) {
+  .review-grid { grid-template-columns: 1fr; }
+}
